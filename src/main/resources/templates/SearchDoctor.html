@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Doctor</title>
+
+    <link rel="stylesheet" href="/css/search-doctor.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+
+        <div>
+            <h1>Clinic Consultation Booking System</h1>
+            <p>Find the right doctor for your consultation</p>
+        </div>
+
+        <a href="/user/dashboard" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            Dashboard
+        </a>
+
+    </header>
+
+    <!-- Search Section -->
+    <section class="section doctor-section search-box">
+
+        <h2>Search Doctor</h2>
+
+        <form id="searchForm" class="search-form">
+
+            <!--<div class="form-group">
+                <label>Doctor Name</label>
+                <input
+                        type="text"
+                        id="doctorName"
+                        placeholder="Enter Doctor Name">
+            </div> -->
+
+            <div class="form-group">
+
+                <label>Specialization</label>
+
+                <select id="specialization" required>
+
+                    <option value="">Select Specialization</option>
+                    <option>General Physician</option>
+                    <option>Cardiologist</option>
+                    <option>Dermatologist</option>
+                    <option>Neurologist</option>
+                    <option>Orthopedic</option>
+                    <option>Pediatrician</option>
+                    <option>Psychiatrist</option>
+                    <option>Gynecologist</option>
+                    <option>ENT Specialist</option>
+                    <option>Ophthalmologist</option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>District</label>
+
+                <select id="district" required>
+
+                    <option value="">Select District</option>
+ <option>Ariyalur</option>
+                <option>Chengalpattu</option>
+                <option>Chennai</option>
+                <option>Coimbatore</option>
+                <option>Cuddalore</option>
+                <option>Dharmapuri</option>
+                <option>Dindigul</option>
+                <option>Erode</option>
+                <option>Kallakurichi</option>
+                <option>Kanchipuram</option>
+                <option>Kanyakumari</option>
+                <option>Karur</option>
+                <option>Krishnagiri</option>
+                <option>Madurai</option>
+                <option>Mayiladuthurai</option>
+                <option>Nagapattinam</option>
+                <option>Namakkal</option>
+                <option>Nilgiris</option>
+                <option>Perambalur</option>
+                <option>Pudukkottai</option>
+                <option>Ramanathapuram</option>
+                <option>Ranipet</option>
+                <option>Salem</option>
+                <option>Sivagangai</option>
+                <option>Tenkasi</option>
+                <option>Thanjavur</option>
+                <option>Theni</option>
+                <option>Thoothukudi</option>
+                <option>Tiruchirappalli</option>
+                <option>Tirunelveli</option>
+                <option>Tirupathur</option>
+                <option>Tiruppur</option>
+                <option>Tiruvallur</option>
+                <option>Tiruvarur</option>
+                <option>Vellore</option>
+                <option>Viluppuram</option>
+                <option>Virudhunagar</option>
+
+                </select>
+
+            </div>
+
+            <div class="button-group">
+
+                <button
+                        type="button"
+                        id="searchButton"
+                        class="search-btn"
+                        onclick="searchBtn()">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Search
+
+                </button>
+
+                <button
+                        type="button"
+                        id="resetButton"
+                        class="reset-btn"
+                        onclick="resetBtn()">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+                    Reset
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- Search Result -->
+
+    <section id="doctorSection">
+
+        <h2 class="title">Available Doctors</h2>
+
+        <div
+                class="doctor-list"
+                id="doctorContainer">
+
+        </div>
+
+        <p
+                id="noDoctorsFound"
+                style="display:none;text-align:center;margin-top:20px;font-weight:bold;">
+
+            No doctors found.
+
+        </p>
+
+    </section>
+
+</div>
+
+<!-- JavaScript -->
+<script src="/js/search-doctor.js"></script>
+
+</body>
+</html>

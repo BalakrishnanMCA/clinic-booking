@@ -1,0 +1,362 @@
+/* ==========================================
+            GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ==========================================
+            GLOBAL
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4fdf7;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+}
+
+
+/* ==========================================
+            HEADER
+========================================== */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    color:#2e8b57;
+    font-size:32px;
+}
+
+.back-btn{
+    text-decoration:none;
+    background:#2e8b57;
+    color:#fff;
+    padding:12px 22px;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.back-btn:hover{
+    background:#246d46;
+}
+
+
+/* ==========================================
+        SEARCH CARD
+========================================== */
+
+.search-card{
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    margin-bottom:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    padding:12px 18px;
+}
+
+.search-box i{
+    color:#2e8b57;
+    font-size:18px;
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    font-size:16px;
+    background:transparent;
+}
+
+
+/* ==========================================
+        SECTION TITLE
+========================================== */
+
+.section-title{
+    color:#2e8b57;
+    margin:30px 0 15px;
+    font-size:24px;
+}
+
+
+/* ==========================================
+        APPOINTMENT CARD
+========================================== */
+
+.appointment-card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    display:grid;
+    grid-template-columns:2fr 1.5fr 1fr 1.5fr;
+    gap:20px;
+    align-items:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.appointment-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 24px rgba(0,0,0,.12);
+}
+
+
+/* ==========================================
+        DOCTOR
+========================================== */
+
+.doctor{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.doctor img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #2e8b57;
+}
+
+.doctor h3{
+    color:#2e8b57;
+    margin-bottom:6px;
+}
+
+.doctor p{
+    color:#666;
+    font-size:15px;
+    margin-bottom:4px;
+}
+
+
+/* ==========================================
+        APPOINTMENT INFO
+========================================== */
+
+.appointment-info p{
+    margin-bottom:10px;
+    color:#555;
+}
+
+.appointment-info i{
+    color:#2e8b57;
+    width:25px;
+}
+
+
+/* ==========================================
+        STATUS
+========================================== */
+
+.status{
+    text-align:center;
+    padding:10px;
+    border-radius:30px;
+    color:white;
+    font-weight:600;
+    width:130px;
+}
+
+.upcoming{
+    background:#ff9800;
+}
+
+.completed{
+    background:#2e8b57;
+}
+
+.cancelled{
+    background:#e53935;
+}
+
+
+/* ==========================================
+        ACTION BUTTONS
+========================================== */
+
+.actions{
+    display:flex;
+    gap:12px;
+    justify-content:center;
+}
+
+.view-btn,
+.cancel-btn{
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:8px;
+    color:white;
+    font-weight:600;
+    transition:.3s;
+}
+
+.view-btn{
+    background:#2e8b57;
+}
+
+.view-btn:hover{
+    background:#246d46;
+}
+
+.cancel-btn{
+    background:#e53935;
+}
+
+.cancel-btn:hover{
+    background:#c62828;
+}
+
+
+/* ==========================================
+        RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+    .appointment-card{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .doctor{
+        justify-content:center;
+        flex-direction:column;
+    }
+
+    .actions{
+        justify-content:center;
+    }
+
+    .status{
+        margin:auto;
+    }
+
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    header h1{
+        font-size:28px;
+    }
+
+    .search-card{
+        padding:20px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .container{
+        width:95%;
+    }
+
+    .appointment-card{
+        padding:20px;
+    }
+
+    .doctor img{
+        width:70px;
+        height:70px;
+    }
+
+    .actions{
+        flex-direction:column;
+    }
+
+    .view-btn,
+    .cancel-btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .section-title{
+        font-size:20px;
+    }
+
+}
+/* ==========================================
+        APPOINTMENT ACTIONS
+========================================== */
+
+.appointment-actions {
+
+    margin-top: 20px;
+
+    text-align: right;
+
+}
+
+
+.view-details-btn {
+
+    border: none;
+
+    background: #2e8b57;
+
+    color: white;
+
+    padding: 11px 20px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+
+.view-details-btn i {
+
+    margin-right: 7px;
+
+}
+
+
+.view-details-btn:hover {
+
+    background: #246d46;
+
+    transform: translateY(-2px);
+
+}

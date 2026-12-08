@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Time Slots</title>
+
+    <link rel="stylesheet" href="/css/doctor-timeslots.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-user-doctor"></i>
+
+            <h2>Doctor Panel</h2>
+
+        </div>
+
+        <ul>
+
+            <li>
+
+                <a href="/doctor/dashboard">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="/doctor/appointments">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Appointments
+
+                </a>
+
+            </li>
+
+            <li class="active">
+
+                <a href="/doctor/timeslots">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    Time Slots
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="/doctor/profile">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    My Profile
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="/doctor/login" id="logoutButton">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <header>
+
+            <h1>Manage Time Slots</h1>
+
+            <p>Set your weekly availability for patient appointments.</p>
+
+        </header>
+
+
+
+        <!-- Add Time Slot -->
+
+        <section class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-plus-circle"></i>
+
+                Add New Time Slot
+
+            </h2>
+
+            <form id="slotForm" class="slot-form">
+
+                <div class="form-group">
+
+                    <label>Working Day</label>
+
+                    <select id="day">
+
+                        <option value="">Select Day</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Start Time</label>
+
+                    <input
+                            type="time"
+                            id="startTime">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>End Time</label>
+
+                    <input
+                            type="time"
+                            id="endTime">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Patients Per Slot</label>
+
+                    <input
+                            type="number"
+                            id="maxPatients"
+                            placeholder="Example: 5">
+
+                </div>
+
+            </form>
+
+            <button
+                    id="saveSlotButton"
+                    class="save-btn">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Slot
+
+            </button>
+
+        </section>
+
+
+
+        <!-- Existing Slots -->
+
+        <section class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                Available Time Slots
+
+            </h2>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>Day</th>
+                    <th>Start Time</th>
+                    <th>End Time</th>
+                    <th>Patients</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="slotTableBody">
+
+                </tbody>
+
+            </table>
+
+            <p id="noSlots"
+               style="display:none;text-align:center;margin:20px;font-weight:bold;">
+
+                No time slots available.
+
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="/js/doctor-timeslots.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,363 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    background:linear-gradient(135deg,#d8f5d0,#a8ddb5,#cceec4);
+}
+
+.register-container{
+    width:100%;
+    max-width:900px;
+    max-height:90vh;
+    overflow-y:auto;
+    background:rgba(255,255,255,.85);
+    backdrop-filter:blur(12px);
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.18);
+}
+
+.register-container h1{
+    text-align:center;
+    color:#246b2d;
+    margin-bottom:8px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#555;
+    margin-bottom:25px;
+}
+
+.progress-container{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:30px;
+    gap:10px;
+}
+
+.progress-step{
+    flex:1;
+    text-align:center;
+    padding:10px;
+    border-radius:10px;
+    background:#eef7eb;
+    color:#246b2d;
+    font-size:14px;
+}
+
+.progress-step span{
+    display:block;
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:4px;
+}
+
+.success-message{
+    display:none;
+    margin-bottom:20px;
+    padding:12px;
+    background:#d8f5d0;
+    color:#21662c;
+    border-left:5px solid #2f8f46;
+    border-radius:8px;
+}
+
+form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+h2{
+    grid-column:1/-1;
+    color:#246b2d;
+    border-bottom:2px solid #d9e8d7;
+    padding-bottom:8px;
+    margin-top:10px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-group label{
+    font-weight:bold;
+    margin-bottom:6px;
+    color:#333;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    border:1px solid #c8d9c5;
+    border-radius:10px;
+    font-size:15px;
+    transition:.3s;
+    background:#fff;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#3d9d5c;
+    box-shadow:0 0 8px rgba(61,157,92,.25);
+}
+
+select{
+    overflow-y:auto;
+}
+
+.specialization-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+    padding:12px;
+    border:1px solid #c8d9c5;
+    border-radius:10px;
+    background:#fff;
+}
+
+.specialization-grid label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-weight:normal;
+    cursor:pointer;
+}
+
+.specialization-grid input{
+    width:auto;
+}
+
+.error{
+    color:#d93025;
+    font-size:12px;
+    margin-top:4px;
+    min-height:16px;
+}
+
+#photo{
+    padding:10px;
+}
+
+.register-btn{
+    grid-column:1/-1;
+    margin-top:10px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#2f8f46;
+    color:#fff;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.register-btn:hover{
+    background:#246b2d;
+    transform:translateY(-2px);
+}
+
+.login-section{
+    margin-top:20px;
+    text-align:center;
+}
+
+.login-section a{
+    text-decoration:none;
+    color:#2f8f46;
+    font-weight:bold;
+}
+
+.login-section a:hover{
+    text-decoration:underline;
+}
+
+.register-container::-webkit-scrollbar{
+    width:8px;
+}
+
+.register-container::-webkit-scrollbar-thumb{
+    background:#8fc79a;
+    border-radius:10px;
+}
+
+@media(max-width:768px){
+    body{
+        padding:15px;
+    }
+
+    .register-container{
+        padding:20px;
+        max-height:95vh;
+    }
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    .specialization-grid{
+        grid-template-columns:1fr;
+    }
+
+    .progress-container{
+        flex-direction:column;
+    }
+}
+textarea{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    resize:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+textarea:focus{
+    border-color:#2e8b57;
+    outline:none;
+    box-shadow:0 0 8px rgba(46,139,87,.2);
+}
+
+.full-width{
+    grid-column:span 2;
+}
+@media(max-width:768px){
+
+    .full-width{
+        grid-column:span 1;
+    }
+
+}
+/* OTP dialog used by user and doctor registration */
+.otp-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.otp-modal[hidden] {
+    display: none;
+}
+
+.otp-dialog {
+    position: relative;
+    width: min(430px, 100%);
+    padding: 30px 26px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.20);
+    text-align: center;
+}
+
+.otp-dialog h2 {
+    margin: 0 0 10px;
+}
+
+.otp-dialog p {
+    color: #64748b;
+    line-height: 1.5;
+}
+
+.otp-close {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    border: 0;
+    background: transparent;
+    font-size: 28px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.otp-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 24px 0 12px;
+}
+
+.otp-digit {
+    width: 46px;
+    height: 52px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    outline: none;
+}
+
+.otp-digit:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.otp-error {
+    min-height: 22px;
+    margin: 8px 0 12px !important;
+    color: #dc2626 !important;
+    font-size: 14px;
+}
+
+.otp-primary-btn,
+.otp-secondary-btn {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.otp-primary-btn {
+    border: 0;
+    background: #2563eb;
+    color: #fff;
+}
+
+.otp-secondary-btn {
+    margin-top: 10px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #334155;
+}
+
+.otp-primary-btn:disabled,
+.otp-secondary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+    .otp-dialog {
+        padding: 28px 16px;
+    }
+
+    .otp-inputs {
+        gap: 5px;
+    }
+
+    .otp-digit {
+        width: 42px;
+        height: 48px;
+    }
+}

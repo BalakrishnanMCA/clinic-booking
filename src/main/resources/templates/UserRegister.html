@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/register.css">
+    
+<!-- Mobile OTP Dialog -->
+<div id="otpModal" class="otp-modal" hidden>
+    <div class="otp-dialog" role="dialog" aria-modal="true" aria-labelledby="otpTitle">
+        <button type="button" id="closeOtpModal" class="otp-close" aria-label="Close">&times;</button>
+        <h2 id="otpTitle">Verify Mobile Number</h2>
+        <p id="otpMessage">We sent a verification OTP to your mobile number.</p>
+
+        <div class="otp-inputs" aria-label="OTP">
+            <input class="otp-digit" maxlength="1" inputmode="numeric" autocomplete="one-time-code">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+        </div>
+
+        <p id="otpError" class="otp-error"></p>
+
+        <button type="button" id="verifyOtpButton" class="otp-primary-btn">
+            Verify OTP
+        </button>
+
+        <button type="button" id="resendOtpButton" class="otp-secondary-btn" disabled>
+            Resend OTP <span id="resendTimer"></span>
+        </button>
+    </div>
+</div>
+
+<script src="/js/user-register.js"></script>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>Create Account</h1>
+
+        <p>Register to continue using the application.</p>
+
+        <form action="/user/register" method="post" id="registerForm">
+
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="mobileNumber">Mobile Number</label>
+                <input
+                    type="tel" id="mobileNumber" name="mobileNumber" maxlength="10" pattern="[0-9]{10}" placeholder="Enter your mobile number" required>
+                </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password" required>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                Register
+            </button>
+
+        </form>
+
+        <div class="divider">
+            <span>OR</span>
+        </div>
+
+        <div class="bottom-link">
+            <span>Already have an account?</span>
+            <a href="/user/login">Login here</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

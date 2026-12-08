@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Payment</title>
+
+    <link rel="stylesheet" href="/css/payment.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+        <a href="/user/bookappointment" class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back
+
+        </a>
+
+        <h1>Payment</h1>
+
+    </header>
+
+
+
+    <!-- Payment Summary -->
+
+    <section class="card">
+
+        <h2>
+
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+
+            Payment Summary
+
+        </h2>
+
+        <table class="summary-table">
+
+            <tr>
+
+                <td>Doctor</td>
+
+                <td id="doctorName"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Specialization</td>
+
+                <td id="doctorSpecialization"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Appointment Date</td>
+
+                <td id="appointmentDate"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Time Slot</td>
+
+                <td id="timeSlot"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Consultation Fee</td>
+
+                <td id="consultationFee"></td>
+
+            </tr>
+
+            <tr>
+
+                <td >Platform Fee</td>
+
+                <td id="platformFee">₹0</td>
+
+            </tr>
+
+            <tr class="total">
+
+                <td>Total Amount</td>
+
+                <td id="totalAmount"></td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+
+
+    <!-- Payment Method -->
+
+    <section class="card">
+
+        <h2>
+
+            <i class="fa-solid fa-wallet"></i>
+
+            Select Payment Method
+
+        </h2>
+
+        <form id="paymentForm">
+
+            <div class="payment-methods">
+
+ <!--                <label class="payment-option">
+
+                    <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Google Pay"
+                            checked>
+
+                    <i class="fa-brands fa-google-pay"></i>
+
+                    Google Pay
+
+                </label>
+ -->
+
+ <!--                <label class="payment-option">
+
+                    <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="UPI">
+
+                    <i class="fa-solid fa-qrcode"></i>
+
+                    UPI
+
+                </label>
+
+-->
+                <label class="payment-option">
+
+                    <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Card">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                    Debit Card
+
+                </label>
+
+
+<!--                 <label class="payment-option">
+
+                    <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Net Banking">
+
+                    <i class="fa-solid fa-building-columns"></i>
+
+                    Net Banking
+
+                </label>
+-->
+
+                <label class="payment-option">
+
+                    <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="Wallet">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                    Wallet
+
+                </label>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- Button -->
+
+    <section class="button-section">
+
+        <button
+                id="payButton"
+                class="pay-btn"
+                onclick="processPayment()">
+
+            <i class="fa-solid fa-lock"></i>
+
+            <span id="payButtonText">
+                Pay
+            </span>
+
+        </button>
+
+    </section>
+
+</div>
+
+<!-- ================= CARD PAYMENT POPUP ================= -->
+
+<div id="cardPaymentModal" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2>
+                <i class="fa-solid fa-credit-card"></i>
+                Debit Card Payment
+            </h2>
+
+            <button type="button"
+                    class="close-btn"
+                    onclick="closeCardPayment()">
+                &times;
+            </button>
+
+        </div>
+
+
+        <div class="card-payment-body">
+
+            <p class="payment-info">
+                Enter your card details to proceed with the payment.
+            </p>
+
+
+            <!-- Card Number -->
+
+            <div class="input-group">
+
+                <label for="cardNumber">
+                    Card Number
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                    <input
+                        type="text"
+                        id="cardNumber"
+                        placeholder="1234 5678 9012 3456"
+                        maxlength="19"
+                        autocomplete="off">
+
+                </div>
+
+            </div>
+
+
+            <!-- Valid Date and CVV -->
+
+            <div class="card-row">
+
+                <div class="input-group">
+
+                    <label for="validDate">
+                        Valid Thru
+                    </label>
+
+                    <input
+                        type="text"
+                        id="validDate"
+                        placeholder="MM/YY"
+                        maxlength="5"
+                        autocomplete="off">
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="cvv">
+                        CVV
+                    </label>
+
+                    <input
+                        type="password"
+                        id="cvv"
+                        placeholder="123"
+                        maxlength="3"
+                        autocomplete="off">
+
+                </div>
+
+            </div>
+
+
+            <div id="cardError" class="card-error"></div>
+
+
+            <button
+                type="button"
+                class="proceed-btn"
+                onclick="paymentCompleted()">
+
+                <i class="fa-solid fa-lock"></i>
+
+                Proceed Payment
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<script src="/js/payment.js"></script>
+
+</body>
+
+</html>

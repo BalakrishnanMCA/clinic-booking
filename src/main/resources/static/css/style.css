@@ -1,0 +1,171 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    /* Pista Green Background */
+    background:linear-gradient(135deg,#d8f3dc,#b7e4c7,#95d5b2);
+
+    overflow:hidden;
+    position:relative;
+}
+
+/* Decorative blurred circles */
+body::before,
+body::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+body::before{
+    width:320px;
+    height:320px;
+    background:#74c69d;
+    top:-100px;
+    left:-100px;
+}
+
+body::after{
+    width:380px;
+    height:380px;
+    background:#52b788;
+    bottom:-120px;
+    right:-120px;
+}
+
+.container{
+
+    width:420px;
+
+    padding:45px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    /* Glassmorphism */
+    background:rgba(255,255,255,.25);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.4);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+.container h1{
+
+    color:#1b4332;
+    font-size:34px;
+    margin-bottom:12px;
+    font-weight:700;
+}
+
+.container p{
+
+    color:#344e41;
+    line-height:28px;
+    margin-bottom:35px;
+    font-size:16px;
+}
+
+.button-group{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.35s;
+}
+
+/* Login Button */
+
+#user{
+
+     background:rgba(255,255,255,.55);
+
+    color:#1b4332;
+
+    border:2px solid #2d6a4f;
+}
+
+#user:hover{
+
+    background:#1b4332;
+
+    color:white;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(45,106,79,.35);
+}
+
+/* Register Button */
+
+#doctor{
+
+    background:rgba(255,255,255,.55);
+
+    color:#1b4332;
+
+    border:2px solid #2d6a4f;
+}
+
+#doctor:hover{
+
+    background:#2d6a4f;
+
+    color:white;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(45,106,79,.30);
+}
+
+/* Card Animation */
+
+.container{
+
+    animation:fadeUp .7s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(35px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

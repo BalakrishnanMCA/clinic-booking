@@ -1,0 +1,322 @@
+/* ==========================================
+            GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ==========================================
+            GLOBAL
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4fdf7;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+
+/* ==========================================
+        SUCCESS CARD
+========================================== */
+
+.success-card{
+    background:#fff;
+    text-align:center;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+
+.success-icon{
+    margin-bottom:20px;
+}
+
+.success-icon i{
+    font-size:90px;
+    color:#2e8b57;
+    animation:pop 0.8s ease;
+}
+
+@keyframes pop{
+
+    0%{
+        transform:scale(0);
+        opacity:0;
+    }
+
+    60%{
+        transform:scale(1.2);
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+.success-card h1{
+    color:#2e8b57;
+    margin-bottom:15px;
+    font-size:36px;
+}
+
+.success-card p{
+    color:#666;
+    font-size:17px;
+    line-height:1.8;
+}
+
+
+/* ==========================================
+        COMMON CARD
+========================================== */
+
+.details-card,
+.instruction-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    margin-bottom:25px;
+
+}
+
+.details-card h2,
+.instruction-card h2{
+
+    color:#2e8b57;
+
+    margin-bottom:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+
+/* ==========================================
+        TABLE
+========================================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+table td{
+
+    padding:15px;
+
+    border-bottom:1px solid #e5e5e5;
+
+    font-size:16px;
+
+}
+
+table td:first-child{
+
+    font-weight:600;
+
+    width:40%;
+
+}
+
+table td:last-child{
+
+    text-align:right;
+
+}
+
+.paid{
+
+    color:#2e8b57;
+
+    font-weight:bold;
+
+}
+
+.paid i{
+
+    margin-right:5px;
+
+}
+
+
+/* ==========================================
+        INSTRUCTIONS
+========================================== */
+
+.instruction-card ul{
+
+    padding-left:25px;
+
+}
+
+.instruction-card li{
+
+    margin-bottom:12px;
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+
+/* ==========================================
+        BUTTONS
+========================================== */
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin:40px 0;
+
+}
+
+.btn{
+
+    text-decoration:none;
+
+    padding:15px 30px;
+
+    border-radius:10px;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.history{
+
+    background:#2e8b57;
+
+}
+
+.dashboard{
+
+    background:#1e6a42;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    opacity:.9;
+
+}
+
+
+/* ==========================================
+        RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .success-card{
+
+        padding:30px 20px;
+
+    }
+
+    .success-card h1{
+
+        font-size:28px;
+
+    }
+
+    .success-icon i{
+
+        font-size:70px;
+
+    }
+
+    .button-group{
+
+        flex-direction:column;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    table td{
+
+        font-size:14px;
+
+        padding:12px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .container{
+
+        width:95%;
+
+    }
+
+    .details-card,
+    .instruction-card{
+
+        padding:20px;
+
+    }
+
+    table td:first-child{
+
+        width:45%;
+
+    }
+
+    .success-card p{
+
+        font-size:15px;
+
+    }
+
+}

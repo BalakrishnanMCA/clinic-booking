@@ -1,0 +1,363 @@
+@import url(
+    'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'
+);
+
+
+/* ==========================================
+        GLOBAL
+========================================== */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+body {
+
+    background: #f4fdf7;
+
+    color: #333;
+
+}
+
+
+.container {
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 30px auto;
+
+}
+
+
+/* ==========================================
+        HEADER
+========================================== */
+
+header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+header h1 {
+
+    color: #2e8b57;
+
+    font-size: 30px;
+
+}
+
+
+.back-btn {
+
+    text-decoration: none;
+
+    background: #2e8b57;
+
+    color: white;
+
+    padding: 11px 20px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+}
+
+
+.back-btn:hover {
+
+    background: #246d46;
+
+}
+
+
+/* ==========================================
+        SUMMARY CARD
+========================================== */
+
+.summary-card {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.08);
+
+}
+
+
+.summary-card h2 {
+
+    color: #2e8b57;
+
+    margin-bottom: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+/* ==========================================
+        DETAILS GRID
+========================================== */
+
+.details-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.detail-item {
+
+    background: #f7fbf8;
+
+    padding: 18px;
+
+    border-radius: 10px;
+
+    border-left: 4px solid #2e8b57;
+
+}
+
+
+.detail-item span {
+
+    display: block;
+
+    font-size: 13px;
+
+    color: #777;
+
+    margin-bottom: 6px;
+
+}
+
+
+.detail-item strong {
+
+    display: block;
+
+    font-size: 16px;
+
+    color: #333;
+
+    word-break: break-word;
+
+}
+
+
+.full-width {
+
+    grid-column: 1 / -1;
+
+}
+
+
+/* ==========================================
+        PRESCRIPTION / NOTES
+========================================== */
+
+.text-box {
+
+    background: #f7fbf8;
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    min-height: 70px;
+
+}
+
+
+.text-box p {
+
+    color: #444;
+
+    line-height: 1.7;
+
+}
+
+
+/* ==========================================
+        STATUS
+========================================== */
+
+.status-section {
+
+    background: white;
+
+    padding: 20px 25px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.08);
+
+    margin-bottom: 40px;
+
+}
+
+
+.status-section span {
+
+    font-weight: 600;
+
+}
+
+
+.status-section strong {
+
+    color: #2e8b57;
+
+}
+
+
+/* ==========================================
+        RESPONSIVE
+========================================== */
+
+@media(max-width: 700px) {
+
+    header {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+
+    .details-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .full-width {
+
+        grid-column: auto;
+
+    }
+
+
+    .summary-card {
+
+        padding: 20px;
+
+    }
+
+
+    .status-section {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+    }
+
+}
+/* ==========================================
+        PDF DOWNLOAD
+========================================== */
+
+.pdf-section {
+
+    text-align: center;
+
+    margin: 35px 0 50px;
+
+}
+
+
+.download-pdf-btn {
+
+    border: none;
+
+    background: #2e8b57;
+
+    color: white;
+
+    padding: 15px 28px;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+
+.download-pdf-btn i {
+
+    margin-right: 8px;
+
+}
+
+
+.download-pdf-btn:hover {
+
+    background: #246d46;
+
+    transform: translateY(-2px);
+
+}
+
+
+@media(max-width: 480px) {
+
+    .download-pdf-btn {
+
+        width: 100%;
+
+        font-size: 15px;
+
+    }
+
+}

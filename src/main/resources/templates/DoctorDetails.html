@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Doctor Details</title>
+
+    <link rel="stylesheet" href="/css/doctor-details.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+        <a href="/user/searchdoctor" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back
+        </a>
+
+        <h1>Doctor Details</h1>
+
+    </header>
+
+
+    <!-- Doctor Profile -->
+
+    <section class="profile-card">
+
+        <div class="profile-image">
+
+            <img
+                    id="doctorImage"
+                    src="/images/default-doctor.png"
+                    alt="Doctor">
+
+        </div>
+
+        <div class="profile-content">
+
+            <h2 id="doctorName"></h2>
+
+            <p
+                    id="doctorQualification"
+                    class="qualification">
+            </p>
+
+            <span
+                    id="doctorSpecialization"
+                    class="specialization">
+            </span>
+
+            <div class="info-grid">
+
+                <div class="info-box">
+
+                    <i class="fa-solid fa-award"></i>
+
+                    <h4>Experience</h4>
+
+                    <p id="doctorExperience"></p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h4>Patients</h4>
+
+                    <p id="doctorPatients">500+</p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <i class="fa-solid fa-money-bill-wave"></i>
+
+                    <h4>Fee</h4>
+
+                    <p id="doctorFee"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Clinic Information -->
+
+    <section class="card">
+
+        <h3>
+
+            <i class="fa-solid fa-hospital"></i>
+
+            Clinic Information
+
+        </h3>
+
+        <div class="details">
+
+            <div>
+
+                <strong>Clinic Name</strong>
+
+                <span id="doctorClinic"></span>
+
+            </div>
+
+            <div>
+
+                <strong>District</strong>
+
+                <span id="doctorDistrict"></span>
+
+            </div>
+
+            <div>
+
+                <strong>City</strong>
+
+                <span id="doctorCity"></span>
+
+            </div>
+
+            <div class="full">
+
+                <strong>Address</strong>
+
+                <span id="doctorAddress"></span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Languages -->
+
+    <section class="card">
+
+        <h3>
+
+            <i class="fa-solid fa-language"></i>
+
+            Languages Spoken
+
+        </h3>
+
+        <div
+                id="languageList"
+                class="language-list">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Available Slots -->
+
+    <section class="card">
+
+        <h3>
+
+            <i class="fa-solid fa-clock"></i>
+
+            Available Time Slots
+
+        </h3>
+
+        <div
+                id="slotContainer"
+                class="slots">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- About -->
+
+    <section class="card">
+
+        <h3>
+
+            <i class="fa-solid fa-user-doctor"></i>
+
+            About Doctor
+
+        </h3>
+
+        <p
+                id="doctorAbout"
+                class="about">
+
+        </p>
+
+    </section>
+
+
+
+    <!-- Appointment -->
+
+    <section class="appointment">
+
+        <button
+                id="bookAppointment"
+                class="appointment-btn">
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            Book Appointment
+
+        </button>
+
+    </section>
+
+</div>
+
+
+<script src="/js/doctor-details.js"></script>
+
+</body>
+</html>

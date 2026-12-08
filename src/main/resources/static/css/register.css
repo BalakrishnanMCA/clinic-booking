@@ -1,0 +1,121 @@
+.card{
+    width:470px;
+}
+/* OTP dialog used by user and doctor registration */
+.otp-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.otp-modal[hidden] {
+    display: none;
+}
+
+.otp-dialog {
+    position: relative;
+    width: min(430px, 100%);
+    padding: 30px 26px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.20);
+    text-align: center;
+}
+
+.otp-dialog h2 {
+    margin: 0 0 10px;
+}
+
+.otp-dialog p {
+    color: #64748b;
+    line-height: 1.5;
+}
+
+.otp-close {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    border: 0;
+    background: transparent;
+    font-size: 28px;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.otp-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 24px 0 12px;
+}
+
+.otp-digit {
+    width: 46px;
+    height: 52px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    outline: none;
+}
+
+.otp-digit:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.otp-error {
+    min-height: 22px;
+    margin: 8px 0 12px !important;
+    color: #dc2626 !important;
+    font-size: 14px;
+}
+
+.otp-primary-btn,
+.otp-secondary-btn {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.otp-primary-btn {
+    border: 0;
+    background: #2563eb;
+    color: #fff;
+}
+
+.otp-secondary-btn {
+    margin-top: 10px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #334155;
+}
+
+.otp-primary-btn:disabled,
+.otp-secondary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+    .otp-dialog {
+        padding: 28px 16px;
+    }
+
+    .otp-inputs {
+        gap: 5px;
+    }
+
+    .otp-digit {
+        width: 42px;
+        height: 48px;
+    }
+}

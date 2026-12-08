@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Doctor Dashboard</title>
+
+    <link rel="stylesheet" href="/css/doctor-dashboard.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-user-doctor"></i>
+
+            <h2>Doctor Panel</h2>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+
+                <a href="/doctor/dashboard">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="/doctor/appointment">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Appointments
+
+                </a>
+
+            </li>
+
+           <!-- <li>
+
+                <a href="/doctor/timeslots">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    Time Slots
+
+                </a>
+
+            </li> -->
+
+            <li>
+
+                <a href="/doctor/profile">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    My Profile
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="/doctor/login" id="logoutButton">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header>
+
+            <div>
+
+                <h1>
+
+                    Welcome,
+                    <span id="doctorName"></span>
+
+                </h1>
+
+                <p>Manage your appointments and patients.</p>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <div class="card">
+
+                <i class="fa-solid fa-calendar-day"></i>
+
+                <h2 id="todayAppointments">0</h2>
+
+                <p>Today's Appointments</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h2 id="totalPatients">0</h2>
+
+                <p>Total Patients</p>
+
+            </div>
+
+            <!-- <div class="card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h2 id="upcomingAppointments">0</h2>
+
+                <p>Upcoming Appointments</p>
+
+            </div> -->
+
+            <div class="card">
+
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                <h2 id="totalEarnings">₹0</h2>
+
+                <p>Total Earnings</p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Today's Appointments -->
+
+        <section class="appointments" >
+
+            <div class="section-header">
+
+                <h2>Today's Appointments</h2>
+
+            </div>
+
+            <table id="TodayAppointmentTable">
+
+                <thead>
+
+                <tr>
+
+                    <th>Patient</th>
+                    <th>Time</th>
+                    <th>Reason</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="todayAppointmentTableBody">
+
+                </tbody>
+
+            </table>
+
+            <p id="noAppointments"
+               style="display:none;text-align:center;margin:20px;font-weight:bold;">
+
+                No Appointments Today
+
+            </p>
+
+        </section>
+
+
+
+        <!-- Quick Actions -->
+
+        <!-- <section class="quick-actions">
+
+            <h2>Quick Actions</h2>
+
+            <div class="action-grid">
+
+               <a href="/doctor/appointments">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Manage Appointments
+
+                </a>
+
+                <a href="/doctor/timeslots">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    Manage Time Slots
+
+                </a> 
+
+                <a href="/doctor/profile">
+
+                    <i class="fa-solid fa-user-pen"></i>
+
+                    Update Profile
+
+                </a>
+
+            </div>
+
+        </section> -->
+
+    </main>
+
+</div>
+
+<script src="/js/doctor-dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Appointment Summary</title>
+
+
+    <link
+        rel="stylesheet"
+        href="/css/appointment-summary.css">
+
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <a
+            href="/user/appointmenthistory"
+            class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back
+
+        </a>
+
+
+        <h1>
+            Appointment Summary
+        </h1>
+
+    </header>
+
+
+
+    <!-- PATIENT DETAILS -->
+
+    <section class="summary-card">
+
+        <h2>
+
+            <i class="fa-solid fa-user"></i>
+
+            Patient Details
+
+        </h2>
+
+
+        <div class="details-grid">
+
+
+            <div class="detail-item">
+
+                <span>
+                    Patient Name
+                </span>
+
+                <strong id="patientName">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>
+                    Age
+                </span>
+
+                <strong id="patientAge">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>
+                    Gender
+                </span>
+
+                <strong id="patientGender">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item full-width">
+
+                <span>
+                    Patient Description
+                </span>
+
+                <strong id="patientDescription">
+                    -
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CONSULTATION DETAILS -->
+
+    <section class="summary-card">
+
+        <h2>
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            Consultation Details
+
+        </h2>
+
+
+        <div class="details-grid">
+
+
+            <div class="detail-item">
+
+                <span>
+                    Consultation Date
+                </span>
+
+                <strong id="appointmentDate">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>
+                    Time Slot
+                </span>
+
+                <strong id="timeSlot">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>
+                    Doctor Name
+                </span>
+
+                <strong id="doctorName">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>
+                    Specialization
+                </span>
+
+                <strong id="specialization">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>
+                    Doctor Email
+                </span>
+
+                <strong id="doctorEmail">
+                    -
+                </strong>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <span>
+                    Qualification
+                </span>
+
+                <strong id="doctorQualification">
+                    -
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PRESCRIPTION -->
+
+    <section class="summary-card">
+
+        <h2>
+
+            <i class="fa-solid fa-prescription-bottle-medical"></i>
+
+            Prescription
+
+        </h2>
+
+
+        <div class="text-box">
+
+            <p id="prescription">
+                No prescription available.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- DOCTOR NOTES -->
+
+    <section class="summary-card">
+
+        <h2>
+
+            <i class="fa-solid fa-note-sticky"></i>
+
+            Doctor Notes
+
+        </h2>
+
+
+        <div class="text-box">
+
+            <p id="doctorNotes">
+                No doctor notes available.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- STATUS -->
+
+    <section class="status-section">
+
+        <span>
+            Appointment Status
+        </span>
+
+        <strong id="status">
+            -
+        </strong>
+
+    </section>
+
+    <!-- DOWNLOAD PDF BUTTON -->
+
+    <div class="pdf-section">
+
+        <button
+            type="button"
+            class="download-pdf-btn"
+            onclick="downloadPrescriptionPDF()">
+
+            <i class="fa-solid fa-file-pdf"></i>
+
+            Download Prescription PDF
+
+        </button>
+
+    </div>
+
+
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+
+<script src="/js/appointment-summary.js"></script>
+
+</body>
+
+</html>

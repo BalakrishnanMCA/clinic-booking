@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patient Details</title>
+
+    <link rel="stylesheet" href="/css/patient-details.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-user-doctor"></i>
+
+            <h2>Doctor Panel</h2>
+
+        </div>
+
+        <ul>
+
+            <li>
+
+                <a href="/doctor/dashboard">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+            <li class="active">
+
+                <a href="/doctor/appointments">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    Appointments
+
+                </a>
+
+            </li>
+
+            <!-- <li>
+
+                <a href="/doctor/timeslots">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    Time Slots
+
+                </a>
+
+            </li> -->
+
+            <li>
+
+                <a href="/doctor/profile">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    My Profile
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+
+            <h1>Patient Details</h1>
+
+            <a href="/doctor/appointment" class="back-btn">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back
+
+            </a>
+
+        </header>
+
+
+
+        <!-- Patient Profile -->
+
+        <section class="profile-card">
+
+            <!-- <img
+                    id="patientImage"
+                    src="/images/default-user.png"
+                    alt="Patient"> -->
+
+            <div>
+
+                <h2 id="patientName"></h2>
+
+                <!-- <p><strong>Patient ID:</strong> <span id="patientId"></span></p> -->
+
+                <p><strong>Age:</strong> <span id="patientAge"></span></p>
+
+                <p><strong>Gender:</strong> <span id="patientGender"></span></p>
+
+                <!-- <p><strong>Blood Group:</strong> <span id="bloodGroup"></span></p> -->
+
+                <p><strong>Phone:</strong> <span id="patientPhone"></span></p>
+
+                <!-- <p><strong>Email:</strong> <span id="patientEmail"></span></p> -->
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Appointment -->
+
+        <section class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                Appointment Details
+
+            </h2>
+
+            <div class="grid">
+
+                <div>
+
+                    <label>Date</label>
+
+                    <input
+                            type="text"
+                            id="appointmentDate"
+                            readonly>
+
+                </div>
+
+                <div>
+
+                    <label>Time</label>
+
+                    <input
+                            type="text"
+                            id="appointmentTime"
+                            readonly>
+
+                </div>
+
+                <!-- <div>
+
+                    <label>Reason for Visit</label>
+
+                    <input
+                            type="text"
+                            id="reasonForVisit"
+                            readonly>
+
+                </div> -->
+
+                <div>
+
+                    <label>Status</label>
+
+                    <input
+                            type="text"
+                            id="appointmentStatus"
+                            readonly>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Symptoms -->
+
+        <section class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-notes-medical"></i>
+
+                Patient Description
+
+            </h2>
+
+            <textarea
+                    id="patientDescription"
+                    rows="5"
+                    readonly></textarea>
+
+        </section>
+
+
+
+        <!-- Doctor Notes -->
+
+        <section class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-file-medical"></i>
+
+                Doctor Notes
+
+            </h2>
+
+            <textarea
+                    id="doctorNotes"
+                    rows="6"
+                    placeholder="Write consultation notes here..."></textarea>
+
+        </section>
+
+
+
+        <!-- Prescription -->
+
+        <section class="card">
+
+            <h2>
+
+                <i class="fa-solid fa-prescription-bottle-medical"></i>
+
+                Prescription
+
+            </h2>
+
+            <textarea
+                    id="prescription"
+                    rows="8"
+                    placeholder="Enter medicines, dosage and instructions..."></textarea>
+
+        </section>
+
+
+
+        <!-- Buttons -->
+
+        <section class="buttons">
+
+            <!-- <button
+                    id="saveNotesButton"
+                    class="save-btn">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Save Notes
+
+            </button> -->
+
+            <button
+                    id="completeConsultationButton"
+                    class="complete-btn"
+                    onclick="completeConsultation()">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Complete Consultation
+
+            </button>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="/js/patient-details.js"></script>
+
+</body>
+
+</html>

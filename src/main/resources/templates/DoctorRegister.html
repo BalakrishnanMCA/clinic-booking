@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Registration</title>
+
+    <link rel="stylesheet" href="/css/doctor-register.css">
+</head>
+<body>
+
+<div class="register-container">
+
+    <h1>Doctor Registration</h1>
+
+    <p class="subtitle">
+        Register to provide clinic consultation services.
+    </p>
+
+    <!-- Progress -->
+
+    <div class="progress-container">
+
+        <div class="progress-step active">
+            <span>①</span>
+            <p>Personal</p>
+        </div>
+
+        <div class="progress-step active">
+            <span>②</span>
+            <p>Professional</p>
+        </div>
+
+        <div class="progress-step active">
+            <span>③</span>
+            <p>Account</p>
+        </div>
+
+        <div class="progress-step active">
+            <span>④</span>
+            <p>Complete</p>
+        </div>
+
+    </div>
+
+    <!-- Success Message -->
+
+    <div id="successMessage" class="success-message">
+        Doctor registered successfully.
+    </div>
+
+    <form id="registerForm" action="/doctor/register" method="post">
+
+        <!-- PERSONAL INFORMATION -->
+
+        <h2>Personal Information</h2>
+
+        <div class="input-group">
+            <label for="name">Full Name</label>
+            <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name">
+
+            <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="input-group">
+            <label for="mobile">Mobile Number</label>
+            <input
+                    type="text"
+                    id="mobile"
+                    name="mobile"
+                    maxlength="10"
+                    placeholder="Enter mobile number">
+
+            <small class="error" id="mobileError"></small>
+        </div>
+
+        <div class="input-group">
+            <label for="email">Email Address</label>
+            <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter email address">
+
+            <small class="error" id="emailError"></small>
+        </div>
+
+        <!-- PROFESSIONAL INFORMATION -->
+
+        <h2>Professional Information</h2>
+
+        <div class="input-group">
+            <label for="license">Medical License Number</label>
+
+            <input
+                    type="text"
+                    id="license"
+                    name="license"
+                    placeholder="Enter medical license number">
+
+            <small class="error" id="licenseError"></small>
+        </div>
+
+        <div class="input-group">
+            <label for="experience">Experience (Years)</label>
+
+            <input
+                    type="number"
+                    id="experience"
+                    name="experience"
+                    min="0"
+                    placeholder="Enter years of experience">
+
+            <small class="error" id="experienceError"></small>
+        </div>
+
+        <div class="input-group">
+
+            <label for="qualification">Qualification</label>
+
+            <select
+                    id="qualification"
+                    name="qualification"
+                    size="1">
+
+                <option value="">Select Qualification</option>
+
+                <option>MBBS - Bachelor of Medicine, Bachelor of Surgery</option>
+                <option>MD - Doctor of Medicine</option>
+                <option>MS - Master of Surgery</option>
+                <option>DM - Doctorate of Medicine</option>
+                <option>MCh - Master of Chirurgiae</option>
+                <option>DNB - Diplomate of National Board</option>
+                <option>BDS - Bachelor of Dental Surgery</option>
+                <option>MDS - Master of Dental Surgery</option>
+                <option>BAMS - Bachelor of Ayurvedic Medicine and Surgery</option>
+                <option>BHMS - Bachelor of Homeopathic Medicine and Surgery</option>
+                <option>BUMS - Bachelor of Unani Medicine and Surgery</option>
+                <option>BSMS - Bachelor of Siddha Medicine and Surgery</option>
+                <option>BNYS - Bachelor of Naturopathy and Yogic Sciences</option>
+                <option>DGO - Diploma in Gynecology and Obstetrics</option>
+                <option>DCH - Diploma in Child Health</option>
+                <option>DA - Diploma in Anesthesiology</option>
+                <option>DTCD - Diploma in Tuberculosis and Chest Diseases</option>
+                <option>DPM - Diploma in Psychological Medicine</option>
+                <option>FNB - Fellowship of National Board</option>
+                <option>PhD - Doctor of Philosophy</option>
+                <option>FRCS - Fellow of the Royal College of Surgeons</option>
+                <option>FRCP - Fellow of the Royal College of Physicians</option>
+                <option>MRCP - Member of the Royal College of Physicians</option>
+                <option>MRCS - Member of the Royal College of Surgeons</option>
+                <option>FCCP - Fellow of the American College of Chest Physicians</option>
+                <option>FAIS - Fellow of the Association of Indian Surgeons</option>
+                <option>FIAGES - Fellowship of Indian Association of Gastrointestinal Endo Surgeons</option>
+                <option>FICO - Fellow of the International Council of Ophthalmology</option>
+                <option>FICS - Fellow of the International College of Surgeons</option>
+                <option>PGDCC - Post Graduate Diploma in Clinical Cardiology</option>
+
+            </select>
+
+            <small class="error" id="qualificationError"></small>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>Specialization (Select up to 4)</label>
+
+            <div class="specialization-grid">
+
+                <label><input type="checkbox" name="specialization" value="General Physician"> General Physician</label>
+                <label><input type="checkbox" name="specialization" value="Cardiologist"> Cardiologist</label>
+                <label><input type="checkbox" name="specialization" value="Neurologist"> Neurologist</label>
+                <label><input type="checkbox" name="specialization" value="Orthopedic"> Orthopedic</label>
+                <label><input type="checkbox" name="specialization" value="Pediatrician"> Pediatrician</label>
+                <label><input type="checkbox" name="specialization" value="Gynecologist"> Gynecologist</label>
+                <label><input type="checkbox" name="specialization" value="Dermatologist"> Dermatologist</label>
+                <label><input type="checkbox" name="specialization" value="ENT Specialist"> ENT Specialist</label>
+                <label><input type="checkbox" name="specialization" value="Ophthalmologist"> Ophthalmologist</label>
+                <label><input type="checkbox" name="specialization" value="Dentist"> Dentist</label>
+                <label><input type="checkbox" name="specialization" value="Psychiatrist"> Psychiatrist</label>
+                <label><input type="checkbox" name="specialization" value="Pulmonologist"> Pulmonologist</label>
+                <label><input type="checkbox" name="specialization" value="Gastroenterologist"> Gastroenterologist</label>
+                <label><input type="checkbox" name="specialization" value="Nephrologist"> Nephrologist</label>
+                <label><input type="checkbox" name="specialization" value="Urologist"> Urologist</label>
+
+            </div>
+
+            <small class="error" id="specializationError"></small>
+
+        </div>
+
+        <!-- Clinic Information -->
+<div class="form-section">
+    <h2>Clinic Information</h2>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+            <label for="clinicName">Clinic Name</label>
+            <input type="text"
+                   id="clinicName"
+                   name="clinicName"
+                   placeholder="Enter Clinic Name"
+                   required>
+        </div>
+
+        <div class="input-group full-width">
+            <label for="clinicAddress">Clinic Address</label>
+            <textarea id="clinicAddress"
+                      name="clinicAddress"
+                      rows="3"
+                      placeholder="Enter Complete Clinic Address"
+                      required></textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="state">State</label>
+            <select id="state" name="state" required>
+                <option value="">Select State</option>
+                <option>Tamil Nadu</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="district">District</label>
+            <select id="district" name="district" required>
+                <option value="">Select District</option>
+                <option>Ariyalur</option>
+                <option>Chengalpattu</option>
+                <option>Chennai</option>
+                <option>Coimbatore</option>
+                <option>Cuddalore</option>
+                <option>Dharmapuri</option>
+                <option>Dindigul</option>
+                <option>Erode</option>
+                <option>Kallakurichi</option>
+                <option>Kanchipuram</option>
+                <option>Kanyakumari</option>
+                <option>Karur</option>
+                <option>Krishnagiri</option>
+                <option>Madurai</option>
+                <option>Mayiladuthurai</option>
+                <option>Nagapattinam</option>
+                <option>Namakkal</option>
+                <option>Nilgiris</option>
+                <option>Perambalur</option>
+                <option>Pudukkottai</option>
+                <option>Ramanathapuram</option>
+                <option>Ranipet</option>
+                <option>Salem</option>
+                <option>Sivagangai</option>
+                <option>Tenkasi</option>
+                <option>Thanjavur</option>
+                <option>Theni</option>
+                <option>Thoothukudi</option>
+                <option>Tiruchirappalli</option>
+                <option>Tirunelveli</option>
+                <option>Tirupathur</option>
+                <option>Tiruppur</option>
+                <option>Tiruvallur</option>
+                <option>Tiruvarur</option>
+                <option>Vellore</option>
+                <option>Viluppuram</option>
+                <option>Virudhunagar</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="city">City / Town</label>
+            <input type="text"
+                   id="city"
+                   name="city"
+                   placeholder="Enter City"
+                   required>
+        </div>
+
+        <div class="input-group">
+            <label for="pincode">Pincode</label>
+            <input type="number"
+                   id="pincode"
+                   name="pincode"
+                   placeholder="Enter Pincode"
+                   required>
+        </div>
+
+        <div class="input-group">
+            <label for="consultationFee">Consultation Fee (₹)</label>
+            <input type="number"
+                   id="consultationFee"
+                   name="consultationFee"
+                   placeholder="Enter Fee"
+                   required>
+        </div>
+
+        <div class="input-group">
+            <label for="mapsLink">Google Maps Link (Optional)</label>
+            <input type="url"
+                   id="mapsLink"
+                   name="mapsLink"
+                   placeholder="https://maps.google.com/...">
+        </div>
+
+    </div>
+</div>
+
+        <!-- ACCOUNT INFORMATION -->
+
+        <h2>Account Information</h2>
+
+        <div class="input-group">
+            <label for="password">Password</label>
+
+            <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Create password">
+
+            <small class="error" id="passwordError"></small>
+        </div>
+
+        <div class="input-group">
+            <label for="confirmPassword">Confirm Password</label>
+
+            <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    placeholder="Confirm password">
+
+            <small class="error" id="confirmPasswordError"></small>
+        </div>
+
+        <button class="register-btn" type="submit">
+            Register
+        </button>
+
+    </form>
+
+    <div class="login-section">
+        <span>Already have an account?</span>
+        <a href="/doctor/login">Login here</a>
+    </div>
+
+</div>
+
+
+<!-- Mobile OTP Dialog -->
+<div id="otpModal" class="otp-modal" hidden>
+    <div class="otp-dialog" role="dialog" aria-modal="true" aria-labelledby="otpTitle">
+        <button type="button" id="closeOtpModal" class="otp-close" aria-label="Close">&times;</button>
+        <h2 id="otpTitle">Verify Mobile Number</h2>
+        <p id="otpMessage">We sent a verification OTP to your mobile number.</p>
+
+        <div class="otp-inputs" aria-label="OTP">
+            <input class="otp-digit" maxlength="1" inputmode="numeric" autocomplete="one-time-code">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+            <input class="otp-digit" maxlength="1" inputmode="numeric">
+        </div>
+
+        <p id="otpError" class="otp-error"></p>
+
+        <button type="button" id="verifyOtpButton" class="otp-primary-btn">
+            Verify OTP
+        </button>
+
+        <button type="button" id="resendOtpButton" class="otp-secondary-btn" disabled>
+            Resend OTP <span id="resendTimer"></span>
+        </button>
+    </div>
+</div>
+
+<script src="/js/doctor-register.js"></script>
+
+</body>
+</html>
+

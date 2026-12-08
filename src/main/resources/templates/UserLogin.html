@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login</title>
+
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/login.css">
+    <script src="/js/user-login.js"></script>
+</head>
+<body>
+
+<div class="card">
+
+    <h1>User Login</h1>
+    <p>Welcome back! Please login to continue.</p>
+
+    <form action="/user/login" method="post" id="loginForm">
+
+        <div class="input-group">
+            <label>Mobile Number</label>
+            <input
+                type="tel"
+                id="mobileNumber"
+                name="mobileNumber"
+                placeholder="Enter Mobile Number"
+                maxlength="10"
+                required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter Password"
+                required>
+        </div>
+
+        <button type="submit" class="primary-btn">
+            Login
+        </button>
+
+    </form>
+
+    <div class="divider">
+        <span>OR</span>
+    </div>
+
+   <div class="bottom-link">
+        <span>Don't have an account?</span>
+        <a href="/user/register">Register here</a>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Appointment Confirmed</title>
+
+    <link rel="stylesheet" href="/css/appointment-success.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Success Card -->
+
+    <section class="success-card">
+
+        <div class="success-icon">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+        </div>
+
+        <h1>Appointment Confirmed!</h1>
+
+        <p>
+
+            Your appointment has been booked successfully.
+
+        </p>
+
+    </section>
+
+
+    <!-- Appointment Details -->
+
+    <section class="details-card">
+
+        <h2>
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            Appointment Details
+
+        </h2>
+
+        <table>
+
+
+
+            <tr>
+
+                <td>Patient Name</td>
+
+                <td id="patientName"></td>
+
+            </tr>
+            <tr>
+
+                <td>Patient Age</td>
+
+                <td id="patientAge"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Patient Gender</td>
+
+                <td id="patientGender"></td>
+
+            </tr>
+            <tr>
+
+                <td>Doctor</td>
+
+                <td id="doctorName"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Qualification</td>
+
+                <td id="doctorQualification"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Specialization</td>
+
+                <td id="doctorSpecialization"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Clinic</td>
+
+                <td id="doctorClinic"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Appointment Date</td>
+
+                <td id="appointmentDate"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Time</td>
+
+                <td id="appointmentTime"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Consultation Fee</td>
+
+                <td id="consultationFee"></td>
+
+            </tr>
+            <tr>
+
+                <td>Platform Fee</td>
+
+                <td id="platformFee"></td>
+
+            </tr>
+            <tr>
+
+                <td>Total Amount</td>
+
+                <td id="totalAmount"></td>
+            </tr>
+            <tr>
+
+                <td>Payment Status</td>
+
+                <td id="paymentStatus" class="paid">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    Paid
+
+                </td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    <!-- Important Instructions -->
+
+    <section class="instruction-card">
+
+        <h2>
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            Instructions
+
+        </h2>
+
+        <ul>
+
+            <li>Please arrive at the clinic 15 minutes before your appointment.</li>
+
+            <li>Carry a valid ID proof.</li>
+
+            <li>Bring previous medical records if available.</li>
+
+            <li>If you are unable to attend, cancel the appointment before the scheduled time.</li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- Buttons -->
+
+    <section class="button-group">
+
+        <a href="/user/appointmenthistory" class="btn history">
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            View Appointments
+
+        </a>
+
+        <a href="/user/dashboard" id="goDashboard" class="btn dashboard">
+
+            <i class="fa-solid fa-house"></i>
+
+            Dashboard
+
+        </a>
+
+    </section>
+
+</div>
+
+<script src="/js/appointment-success.js"></script>
+
+</body>
+
+</html>

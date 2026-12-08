@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Appointment</title>
+
+    <link rel="stylesheet" href="/css/book-appointment.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+        <a href="/user/dashboard" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back
+        </a>
+
+        <h1>Book Appointment</h1>
+
+    </header>
+
+
+    <!-- Doctor Information -->
+
+    <section class="card">
+
+        <h2>
+            <i class="fa-solid fa-user-doctor"></i>
+            Doctor Information
+        </h2>
+
+        <div class="doctor-info">
+
+            <!-- <div class="doctor-image">
+
+                <img
+                        id="doctorImage"
+                        src="/images/default-doctor.png"
+                        alt="Doctor">
+
+            </div> -->
+
+            <div class="doctor-details">
+
+                <h3 id="doctorName"></h3>
+
+                <p id="doctorQualification"></p>
+
+                <p id="doctorSpecialization"></p>
+
+                <p id="doctorClinic"></p>
+
+                <h4 id="consultationFee"></h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Patient Details -->
+
+    <section class="card">
+
+        <h2>
+
+            <i class="fa-solid fa-user"></i>
+
+            Patient Details
+
+        </h2>
+
+        <form id="appointmentForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Patient Name</label>
+
+                    <input
+                            type="text"
+                            id="patientName"
+                            placeholder="Enter Patient Name">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Mobile Number</label>
+
+                    <input
+                            type="text"
+                            id="mobileNumber"
+                            placeholder="Enter Mobile Number">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Age</label>
+
+                    <input
+                            type="number"
+                            id="age"
+                            placeholder="Enter Age">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Gender</label>
+
+                    <select id="gender">
+
+                        <option value="">Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                    <label>Reason For Visit</label>
+
+                    <textarea
+                            rows="5"
+                            id="reasonForVisit"
+                            placeholder="Describe your health issue..."></textarea>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- Appointment Details -->
+
+    <section class="card">
+
+        <h2>
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            Appointment Details
+
+        </h2>
+
+        <div class="form-grid">
+
+            <div class="form-group">
+
+                <label>Appointment Date</label>
+
+                <input
+                        type="date"
+                        id="appointmentDate">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Selected Time Slot</label>
+
+                <select id="TimeSlot">
+                        
+                </select>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Payment Summary -->
+
+    <section class="card">
+
+        <h2>
+
+            <i class="fa-solid fa-wallet"></i>
+
+            Payment Summary
+
+        </h2>
+
+        <table class="payment-table">
+
+            <tr>
+
+                <td>Consultation Fee</td>
+
+                <td id="paymentConsultationFee"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Platform Fee</td>
+
+                <td id="paymentPlatformFee">₹0</td>
+
+            </tr>
+
+            <tr class="total">
+
+                <td>Total Amount</td>
+
+                <td id="totalAmount"></td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+
+
+    <!-- Proceed Button -->
+
+    <section class="button-section">
+
+        <button
+                id="proceedPayment"
+                class="payment-btn">
+
+            <i class="fa-solid fa-credit-card"></i>
+
+            Proceed to Payment
+
+        </button>
+
+    </section>
+
+</div>
+
+
+<script src="/js/book-appointment.js"></script>
+
+</body>
+
+</html>

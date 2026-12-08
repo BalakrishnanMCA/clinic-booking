@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Appointment History</title>
+
+    <link rel="stylesheet" href="/css/appointment-history.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+        <a href="/user/dashboard" class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Dashboard
+
+        </a>
+
+        <h1>My Appointments</h1>
+
+    </header>
+
+
+
+    <!-- Search -->
+
+    <!----<section class="search-card">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                    type="text"
+                    id="searchDoctor"
+                    placeholder="Search by Doctor Name">
+
+        </div>
+
+    </section> -->
+
+
+    <!-- Appointment History -->
+
+    <h2 class="section-title">
+
+     Appointment List
+
+    </h2>
+
+    <div id="AppointmentsCard">
+
+    </div>
+
+    <p id="noCompletedAppointments"
+       style="display:none;text-align:center;margin:20px;font-weight:bold;">
+
+        No Appointments
+
+    </p>
+
+
+
+<script src="/js/appointment-history.js"></script>
+
+</body>
+
+</html>

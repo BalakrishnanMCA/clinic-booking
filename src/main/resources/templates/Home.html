@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Document</title>
+</head>
+<body>
+<div class="container">
+
+    <h1>Welcome 👋</h1>
+
+    <p>
+        Welcome to our application.<br>
+        Please Login or Register to continue.
+    </p>
+
+    <div class="button-group">
+        <button id="user">Enter as a user</button>
+        <button id="doctor">Enter as a Doctor</button>
+    </div>
+
+</div>
+</body>
+<script>
+    document.getElementById("user").addEventListener("click", function() {
+        window.location.href = "/user/login";
+    });
+
+    document.getElementById("doctor").addEventListener("click", function() {
+        window.location.href = "/doctor/login";
+    });
+</script>
+</html>
